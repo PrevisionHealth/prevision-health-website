@@ -180,6 +180,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--hz);outline-offset:4p
 .pc{margin:0;border:1px solid var(--line);border-radius:22px;background:rgba(6,8,12,.42);padding:12px 12px 26px}
 .in .pc:nth-child(2){transition-delay:.45s}.in .pc:nth-child(3){transition-delay:.6s}
 .ph{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;margin-bottom:20px;border-radius:14px;border:1px solid rgba(242,244,245,.07);background:radial-gradient(80% 60% at 50% 35%,rgba(185,196,214,.15),rgba(185,196,214,0) 70%),linear-gradient(170deg,rgba(185,196,214,.08),rgba(185,196,214,.015))}
+.ph{position:relative;overflow:hidden}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 .ph b{font-size:clamp(40px,5.6vw,96px);font-weight:300;font-stretch:120%;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px rgba(242,244,245,.42)}
 .pc h3{margin:0 6px 8px;font-size:clamp(18px,1.45vw,21px);font-weight:500;line-height:1.25}
 .role{margin:0 6px 12px;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--acc)}
@@ -193,9 +194,9 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--hz);outline-offset:4p
 <p class="sm fade">The people building Prevision Health and its ventures.</p>
 </div>
 <div class="team rv tz">
-<article class="pc fade"><div class="ph"><b aria-hidden="true">TK</b></div><div><h3>Prof. Dr. Thomas Kälicke</h3><p class="role">CMO</p><p class="pl">Longevity physician and author of the book LNGVTY.</p></div></article>
-<article class="pc fade"><div class="ph"><b aria-hidden="true">JS</b></div><div><h3>Jens Schering</h3><p class="role">CEO</p></div></article>
-<article class="pc fade"><div class="ph"><b aria-hidden="true">DK</b></div><div><h3>Daniel Kraft</h3><p class="role">COO</p></div></article>
+<article class="pc fade"><div class="ph"><img src="team-tk.webp" alt="Prof. Dr. Thomas Kälicke" width="720" height="900" loading="lazy" decoding="async"></div><div><h3>Prof. Dr. Thomas Kälicke</h3><p class="role">CMO</p><p class="pl">Longevity physician and author of the book LNGVTY.</p></div></article>
+<article class="pc fade"><div class="ph"><img src="team-js.webp" alt="Jens Schering" width="720" height="900" loading="lazy" decoding="async"></div><div><h3>Jens Schering</h3><p class="role">CEO</p></div></article>
+<article class="pc fade"><div class="ph"><img src="team-dk.webp" alt="Daniel Kraft" width="720" height="900" loading="lazy" decoding="async"></div><div><h3>Daniel Kraft</h3><p class="role">COO</p></div></article>
 </div>
 </section>
 
